@@ -75,7 +75,8 @@ section { padding-block: clamp(3rem, 7vw, 5.5rem); }
 .me { width: max(17rem, 26.5 * var(--u)); }
 .intro { padding-block: clamp(1.75rem, 3vw, 2.5rem); background: var(--accent-dark); color: #fff; }
 .intro .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; }
-.intro .wrap > div { flex: 1 1 26rem; }
+.intro .wrap > div:first-child { flex: 1 1 26rem; }
+.intro .social { margin-top: .75rem; }
 .intro .lead { max-width: 29em; text-wrap: balance; }
 .intro .button { border-color: #fff; background: #fff; color: var(--accent); }
 .intro .button.plain { background: transparent; color: #fff; }
@@ -98,9 +99,26 @@ h1 + .lead { margin-top: .75rem; }
 .lead + h2 { margin-top: 3.5rem; }
 h2 + .cards { margin-top: 1.5rem; }
 
-.reach > div { padding-block: .9rem; border-bottom: 1px solid var(--line); }
-.reach > div:last-child { border: 0; }
-.reach dd { font-size: 1.125rem; font-weight: 600; overflow-wrap: anywhere; }
+.split.contact { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+.reach { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.2rem), 1fr)); gap: 1.5rem; }
+.reach li { position: relative; display: flex; align-items: center; gap: .9rem; color: var(--soft); font-size: .9375rem; line-height: 1.4; }
+.reach li > .icon { flex: none; background: var(--accent); color: #fff; }
+.reach a { display: block; font-size: 1rem; font-weight: 600; }
+.reach a::after { content: ""; position: absolute; inset: 0; }
+
+/* Icons: Lucide, ISC license */
+.icon { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 8px; transition: background-color .15s; }
+.icon::before { content: ""; width: 1.375rem; height: 1.375rem; background: currentColor; mask: var(--i) center / contain no-repeat; }
+.social { display: flex; flex-wrap: wrap; gap: .25rem; margin-left: -.7rem; }
+.social a { color: inherit; }
+.social a:hover { background: rgb(255 255 255 / .16); color: inherit; }
+@media (forced-colors: active) { .icon::before { forced-color-adjust: none; background: LinkText; } }
+.i-email { --i: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect width=%2220%22 height=%2216%22 x=%222%22 y=%224%22 rx=%222%22/%3E%3Cpath d=%22m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7%22/%3E%3C/svg%3E"); }
+.i-linkedin { --i: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z%22/%3E%3Crect width=%224%22 height=%2212%22 x=%222%22 y=%229%22/%3E%3Ccircle cx=%224%22 cy=%224%22 r=%222%22/%3E%3C/svg%3E"); }
+.i-facebook { --i: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z%22/%3E%3C/svg%3E"); }
+.i-instagram { --i: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect width=%2220%22 height=%2220%22 x=%222%22 y=%222%22 rx=%225%22/%3E%3Cpath d=%22M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01%22/%3E%3C/svg%3E"); }
+.i-github { --i: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4M9 18c-4.51 2-5-2-7-2%22/%3E%3C/svg%3E"); }
+.i-web { --i: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%2210%22/%3E%3Cpath d=%22M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20%22/%3E%3C/svg%3E"); }
 
 /* Product colors: bg and ink for the big bands, act for the button, mark for numbers on white */
 .p-flex-hub { --bg: #6a0a1c; --on: #fff; --act: #fff; --act-on: #6a0a1c; --mark: #9b0c23; }
@@ -205,7 +223,8 @@ figcaption { margin-top: .7rem; }
 .results h2 + p { margin-top: .35rem; max-width: 40em; }
 
 .site-footer { padding-block: 1.75rem; background: var(--accent-dark); color: #fff; font-size: .9375rem; }
-.site-footer a { margin-left: 1.25rem; color: inherit; }
+.site-footer a { color: inherit; }
+.site-footer p:first-child a { margin-left: 1.25rem; }
 
 /* Tablet and phone */
 @media (max-width: 860px) {
@@ -232,9 +251,9 @@ figcaption { margin-top: .7rem; }
   .with-phone .phone { position: static; width: min(68%, 17rem); margin-inline: auto; }
   .stage picture .shot { width: min(100%, 24rem); margin-inline: auto; }
   .me { margin-top: 8.5vw; }
-  .intro .wrap > div { flex-basis: 100%; }
+  .intro .wrap > div:first-child { flex-basis: 100%; }
+  .split.contact { grid-template-columns: minmax(0, 1fr); }
   .site-footer .bar { flex-direction: column; align-items: flex-start; gap: .5rem; }
-  .site-footer a { margin: 0 1.25rem 0 0; }
 }
 /* Motion. The entrances on scroll and the counting numbers are in script.js. */
 .hero, .product-hero { position: relative; isolation: isolate; }
@@ -248,7 +267,7 @@ figcaption { margin-top: .7rem; }
   main > section:first-child :is(.wrap:not(.split), .split > div) > *, .title, .me, .intro .wrap > * { animation: rise .7s var(--ease-out) backwards; }
   .me { animation-delay: .12s; }
   .intro .wrap > div { animation-delay: .24s; }
-  .intro .buttons { animation-delay: .32s; }
+  .intro .wrap > div + div { animation-delay: .32s; }
   main > section:first-child :is(.wrap, .split > div) > :nth-child(2) { animation-delay: .08s; }
   main > section:first-child :is(.wrap, .split > div) > :nth-child(3) { animation-delay: .16s; }
   main > section:first-child :is(.wrap, .split > div) > :nth-child(4) { animation-delay: .24s; }
