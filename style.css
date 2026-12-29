@@ -75,7 +75,7 @@ section { padding-block: clamp(3rem, 7vw, 5.5rem); }
 .hero .button:hover { border-color: var(--tint); background: var(--tint); color: var(--accent-dark); }
 .hero :focus-visible, .site-footer :focus-visible { outline-color: #fff; }
 .hero .buttons { margin-top: 1.75rem; }
-.me { width: min(100%, 22rem); aspect-ratio: 1; margin-left: auto; border-radius: 8px; object-fit: cover; object-position: 50% 25%; }
+.me { width: min(100%, 22rem); aspect-ratio: 4 / 5; margin-left: auto; border-radius: 8px; }
 
 .split > div > h3:first-child { margin-top: .5rem; }
 .jobs li { padding-block: .9rem; border-bottom: 1px solid var(--line); color: var(--soft); }
