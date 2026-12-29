@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hati Tayo: split shared costs to the last centavo</title>
+<meta name="description" content="Hati Tayo is Filipino for “let’s split it.” It works out who owes what, then settles it in one payment.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hati Tayo: split shared costs to the last centavo">
+<meta property="og:description" content="Hati Tayo is Filipino for “let’s split it.” It works out who owes what, then settles it in one payment.">
+<meta property="og:url" content="https://mkmacasaet.github.io/MyPortfolio/hati-tayo.html">
+<meta property="og:image" content="https://mkmacasaet.github.io/MyPortfolio/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="product p-hati-tayo">
+<a class="skip" href="#main">Skip to the main content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="name" href="index.html">Marc Kim Macasaet</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About me</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li class="has-sub"><a href="work.html" class="open">Work samples</a>
+          <ul class="sub">
+          <li><a href="flex-hub.html">SISFU Flex Hub</a></li>
+          <li><a href="studio.html">Marketing studio website</a></li>
+          <li><a href="leopoldo.html">LEOPOLDO jewelry</a></li>
+          <li><a href="watch-page.html">Watch charger page</a></li>
+          <li><a href="jobquest.html">JobQuest</a></li>
+          <li><a href="hati-tayo.html" aria-current="page">Hati Tayo</a></li>
+          <li><a href="subsquad.html">SubSquad</a></li>
+          <li><a href="party.html">Party e-Program</a></li>
+          <li><a href="other-work.html">Operations and marketing</a></li>
+          </ul>
+        </li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="product-hero">
+  <div class="wrap">
+    <p class="product-name">Hati Tayo</p>
+    <h1>Split shared costs to the last centavo</h1>
+    <p class="lead">Hati Tayo is Filipino for “let’s split it.” It works out who owes what, then settles it in one payment.</p>
+    <p class="buttons"><a class="button" href="#tour">Take the tour</a> <a class="button plain" href="pdf/hati-tayo.pdf">Get the full deck (PDF)</a></p>
+    <div class="stage with-phone">
+      <img class="shot" src="img/hati-home-1600.webp" srcset="img/hati-home-800.webp 800w, img/hati-home-1600.webp 1600w" sizes="(max-width: 1200px) 92vw, 1120px" width="1600" height="833" alt="Hati Tayo’s Home screen with sample data: what one partner owes, recent expenses, and this month’s bills">
+      <img class="phone" src="img/hati-tayo-phone.webp" width="600" height="1298" alt="Hati Tayo on a phone">
+    </div>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="wrap">
+    <p class="note">Shown with sample data.</p>
+    <dl class="numbers">
+      <div><dt>built-in tests passed</dt><dd>85 of 85</dd></div>
+      <div><dt>payment to settle up</dt><dd>Just 1</dd></div>
+      <div><dt>logins needed for housemates</dt><dd>0</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="demo">
+  <div class="wrap split">
+    <div>
+      <h2>Try it now</h2>
+      <p>Type an amount and pick how many people share it. This uses the same rule as the app.</p>
+    </div>
+    <form id="split">
+      <label>Amount in pesos <input id="amount" inputmode="decimal" autocomplete="off" maxlength="12" value="1000"></label>
+      <label>People sharing it
+        <select id="people"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select>
+      </label>
+      <output id="shares" for="amount people">
+        <span class="shares"><b>333.34</b> <b>333.33</b> <b>333.33</b></span>
+        <span class="sum">Adds up to 1,000.00. The payer’s share takes the extra centavo.</span>
+      </output>
+    </form>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <h2>What changes</h2>
+    <table class="versus">
+      <thead><tr><th scope="col">Splitting by hand</th><th scope="col">With Hati Tayo</th></tr></thead>
+      <tbody>
+        <tr><td>Rounded shares that miss a centavo</td><td>Shares that always match the total</td></tr>
+        <tr><td>Guessing who’s ahead</td><td>One amount to pay</td></tr>
+        <tr><td>“Whose turn is it for the rent?”</td><td>Bills that know whose turn it is</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="tour" class="tour">
+  <div class="wrap">
+    <article class="feature">
+      <div>
+        <h2>One form works out every share</h2>
+        <p>Add the cost, who paid and who shares it. You see who owes whom before you save.</p>
+      </div>
+      <a class="zoom" href="img/hati-expense-1600.webp"><img src="img/hati-expense-1600.webp" srcset="img/hati-expense-800.webp 800w, img/hati-expense-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 740px" width="1600" height="833" loading="lazy" alt="The New expense form: who paid, who shares it, and each person’s exact share"></a>
+    </article>
+    <article class="feature">
+      <div>
+        <h2>Settle a month in one payment</h2>
+        <p>Every open item becomes one amount. Changed your mind? There’s an Undo button.</p>
+      </div>
+      <a class="zoom" href="img/hati-settle-1600.webp"><img src="img/hati-settle-1600.webp" srcset="img/hati-settle-800.webp 800w, img/hati-settle-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 740px" width="1600" height="833" loading="lazy" alt="The Settle up screen: one amount to pay, the items it covers and past settlements"></a>
+    </article>
+    <article class="feature">
+      <div>
+        <h2>Send an invoice as a picture</h2>
+        <p>Housemates get every item, the total and a QR code to pay. They never need to sign in.</p>
+      </div>
+      <a class="zoom" href="img/hati-phones-1600.webp"><img src="img/hati-phones-1600.webp" srcset="img/hati-phones-800.webp 800w, img/hati-phones-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 740px" width="1600" height="1080" loading="lazy" alt="Three phone screens: Home, New expense, and an invoice with a sample QR code"></a>
+    </article>
+    <article class="feature">
+      <div>
+        <h2>See where the money goes</h2>
+        <p>Pick a month to see spending by category and compare the last six months.</p>
+      </div>
+      <a class="zoom" href="img/hati-stats-1600.webp"><img src="img/hati-stats-1600.webp" srcset="img/hati-stats-800.webp 800w, img/hati-stats-1600.webp 1600w" sizes="(max-width: 860px) 92vw, 740px" width="1600" height="833" loading="lazy" alt="The Stats screen: spending by category, the last six months, and how much each person paid"></a>
+    </article>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <h2>Settled in three steps</h2>
+    <ol class="steps">
+      <li><h3>Add</h3><p>Enter the cost and who shares it.</p></li>
+      <li><h3>Check</h3><p>See each share, down to the centavo.</p></li>
+      <li><h3>Settle</h3><p>Pay one amount and clear the list.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Also included</h2>
+    <ul class="extras">
+      <li><h3>Monthly bills</h3><p>Rent and internet fill in with the usual amount.</p></li>
+      <li><h3>Custom splits</h3><p>Each cost can have its own shares.</p></li>
+      <li><h3>Light and dark</h3><p>Follows the phone’s own setting.</p></li>
+    </ul>
+    <dl class="facts">
+      <div><dt>Made as</dt><dd>A personal web app, 2026</dd></div>
+      <div><dt>My part</dt><dd>Planned, designed and built it</dd></div>
+      <div><dt>Built with</dt><dd>Google Apps Script, Google Sheets, JavaScript and AI coding tools</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <h2>Have a calculation that must be exact?</h2>
+    <p class="lead">Tell me how it works today, and I’ll tell you what I’d build.</p>
+    <p class="buttons"><a class="button" href="mailto:mmacasaet11@gmail.com?subject=About%20Hati%20Tayo">Email me</a> <a class="button plain" href="pdf/hati-tayo.pdf">See all 12 pages (PDF)</a></p>
+  </div>
+</section>
+
+<nav class="next" aria-label="Other projects">
+  <div class="wrap bar">
+    <a href="jobquest.html">← JobQuest</a>
+    <a href="subsquad.html">SubSquad →</a>
+  </div>
+</nav>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap bar">
+    <p>© 2026 Marc Kim Macasaet</p>
+    <p><a href="mailto:mmacasaet11@gmail.com?subject=Your%20portfolio">Email</a> <a href="https://www.linkedin.com/in/marc-kim-macasaet/">LinkedIn</a> <a href="work.html">Work samples</a></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
